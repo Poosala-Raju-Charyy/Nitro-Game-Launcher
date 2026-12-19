@@ -54,13 +54,14 @@ Build from Source
 Clone the repository:
 
 bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/Poosala-Raju-Charyy/Nitro-Game-Launcher.git
+
 
 
 Navigate into the project directory:
 
 bash
-cd YOUR_REPOSITORY
+cd Poosala-Raju-Charyy
 
 
 Follow the build instructions for your project's programming language and build system.
